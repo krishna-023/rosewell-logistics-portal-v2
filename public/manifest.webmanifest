@@ -1,0 +1,26 @@
+{
+  "id": "/driver/",
+  "name": "Rosewell Logistics Driver Portal",
+  "short_name": "Rosewell Driver",
+  "description": "Driver loads, dispatch messages and location sharing for Rosewell Logistics.",
+  "start_url": "/driver/dashboard",
+  "scope": "/driver/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#8b0000",
+  "icons": [
+    {
+      "src": "/images/pwa-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
